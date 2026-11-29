@@ -17,7 +17,7 @@
 
 | 项目 | 路径 | 说明 |
 | --- | --- | --- |
-| Edge TTS 中文朗读 | `plugins/edge-tts` | 中文化的 Obsidian 语音朗读插件，基于 Microsoft Edge Read Aloud API，重点优化中文播放面板、代理连接、语速控制和临时音频清理。 |
+| Edge TTS 中文朗读 | [cheer932041235/obsidian-edge-tts](https://github.com/cheer932041235/obsidian-edge-tts)（旧版归档：`plugins/edge-tts`） | 中文化的 Obsidian 语音朗读插件（独立仓库已更新至 v3.8.1，含右侧全中文面板、跟随高亮、Edge 403 端点修复与可直接下载的 Release）。 |
 | Presenter | `plugins/presenter` | 面向教学、演示和讲课场景的 Obsidian 标注插件，可在笔记上进行绘制、高亮、橡皮擦等操作。 |
 
 ### 主题
